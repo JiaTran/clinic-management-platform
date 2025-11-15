@@ -1,6 +1,9 @@
 // API Configuration Constants
 export const API_CONFIG = {
-  BASE_URL: process.env.EXPO_PUBLIC_API_URL || 'http://10.2.50.196:8000/api',
+  // Development URLs
+  BASE_URL: __DEV__
+    ? 'http://172.20.10.14:8000/api' // Local development
+    : 'https://your-production-api.com/api', // Production URL
 
   TIMEOUT: 10000, // 10 seconds
   RETRY_ATTEMPTS: 3,
